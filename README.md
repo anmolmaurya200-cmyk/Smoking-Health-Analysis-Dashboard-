@@ -2,9 +2,11 @@
 
 **Sapphire IQ · Healthcare Analytics**
 
-An interactive Power BI dashboard that explores how smoking behaviour relates to health outcomes across a dataset of **10,000 patients**. It brings together patient demographics, smoking habits, exposure levels, blood pressure risk, cholesterol and diagnosed conditions on a single 1920 × 1080 page, with slicers for fast filtering.
+An interactive Power BI dashboard that explores how smoking behaviour relates to health outcomes across a dataset of **10,000 patients**. It brings together patient demographics, smoking habits, exposure levels, blood pressure risk, cholesterol and diagnosed conditions on a single page, with slicers for fast filtering.
 
-![Dashboard Preview](dashboard-preview.png)
+![Smoking and Health Dashboard](Smoking%20and%20Health%20Dashboard.png)
+
+📊 **Power BI file:** [Smoking_and_Health_Analysis_Dashboard.pbix](Smoking_and_Health_Analysis_Dashboard.pbix)
 
 ---
 
@@ -73,7 +75,7 @@ Derived categories such as age group, blood pressure risk and exposure level are
 
 ## How to Use
 
-1. Download `Smoking_and_Health_Analysis_Dashboard.pbix`.
+1. Download [`Smoking_and_Health_Analysis_Dashboard.pbix`](Smoking_and_Health_Analysis_Dashboard.pbix).
 2. Open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free).
 3. Use the slicers at the top to filter by age group, smoking status, gender or region.
 4. Click any chart element to cross-filter the rest of the page.
@@ -82,8 +84,8 @@ Derived categories such as age group, blood pressure risk and exposure level are
 
 ```
 ├── Smoking_and_Health_Analysis_Dashboard.pbix
-├── README.md
-└── dashboard-preview.png
+├── Smoking and Health Dashboard.png
+└── README.md
 ```
 
 ## Skills Demonstrated
@@ -99,3 +101,4 @@ Derived categories such as age group, blood pressure risk and exposure level are
 **Anmol**, aspiring Data Analyst  
 Project completed as part of the **Sapphire IQ** data analytics internship programme.
 
+> **Note:** The dataset is used for learning and portfolio purposes only. Findings should not be treated as medical advice.
